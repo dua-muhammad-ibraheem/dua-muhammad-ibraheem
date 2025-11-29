@@ -1,7 +1,5 @@
 # Hi there 👋  
-I'm **Dua Ibrahim**, an aspiring Full-Stack Developer from Karachi, Pakistan.  
-I enjoy learning new technologies and building small web projects as I grow my skills.  
-
+🌱 I’m currently learning ...
 <!--
 **dua-muhammad-ibraheem/dua-muhammad-ibraheem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
